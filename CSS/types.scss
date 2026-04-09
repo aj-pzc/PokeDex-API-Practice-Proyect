@@ -1,0 +1,65 @@
+@import "properties.scss";
+@import "layout.scss";
+
+.normal{
+    background-color: $type-normal;
+    
+}
+.fire{
+    background-color: $type-fire;
+}
+.water{
+    background-color: $type-water;
+}
+.grass{
+    background-color: $type-grass;
+    
+}
+.electric{
+    background-color: $type-electric;
+    color: $text-color-dark !important;
+}
+.ice{
+    background-color: $type-ice;
+    color: $text-color-dark !important;
+}
+.fighting{
+    background-color: $type-fighting;
+}
+.poison{
+    background-color: $type-poison;
+}
+.ground{
+    background-color: $type-ground;
+    color: $text-color-dark !important;
+}
+.flying{
+    background-color: $type-flying;
+}
+.psychic{
+    background-color: $type-psychic;
+}
+.bug{
+    background-color: $type-bug;
+    color: $text-color-dark !important;
+}
+.rock{
+    background-color: $type-rock;
+}
+.ghost{
+    background-color: $type-ghost;
+}
+.dragon{
+    background-color: $type-dragon;
+}
+.dark{
+    background-color: $type-dark;
+}
+.steel{
+    background-color: $type-steel;
+    color: $text-color-dark !important;
+}
+.fairy{
+    background-color: $type-fairy;
+    color: $text-color-dark !important;
+}

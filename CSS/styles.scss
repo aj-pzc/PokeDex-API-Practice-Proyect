@@ -1,0 +1,99 @@
+@import 'properties.scss';
+@import 'mixins.scss';
+@import 'layout.scss';
+@import 'types.scss';
+
+body{
+    background-color: $primary-color;
+    margin:0;
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.header{
+    background-color: $background-color;
+
+    &__link{
+        text-decoration: none;
+    }
+
+    &__title{
+        @include titles;
+        &:hover{
+            color: $text-color-light;
+        }
+        &:active{
+            color: $text-color-accent;
+            transform: scale(.95);
+        }
+    };
+
+}
+
+#pokeSearch{
+    border: 5px solid #b2cdf5;
+    height: 48px;
+    width: 40%;
+    font-size: 1.2rem;
+    font-family: "Lexend Deca", sans-serif;
+    padding-left: 10px;
+}
+
+#search-button{
+    background-color: #972f21;
+    color:$text-color;
+    padding:13px 20px;
+    border:none;
+    font-weight: 400;
+    font-size: 1.2rem;
+    font-family: "Lexend Deca", sans-serif;
+
+    &:hover{
+        cursor:pointer;
+        background-color: #0e3652;
+    }
+
+    &:active{
+        transform: scale(.95);        
+        background-color: #204f70;
+    }
+}
+
+.pokeCard{
+    background-color: $card-color;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: all 0.2s ease;
+    cursor: pointer;
+
+    &:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+}
+
+.pokeName{
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+.pokeType{
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: .95rem;
+    text-align: center;
+    letter-spacing: .1rem;
+    color: $text-color;
+}
+
+
+
+
+
+

@@ -1,0 +1,278 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  height: 10rem;
+  padding: 10px;
+}
+.header__logo {
+  width: auto;
+  max-width: 250px;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  box-sizing: border-box;
+  justify-content: center;
+  padding: 20px;
+  gap: 5px;
+}
+
+.pokeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.pokeInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.typesDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  box-sizing: border-box;
+  gap: 5px;
+  margin: 5px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  height: 10rem;
+  padding: 10px;
+}
+.header__logo {
+  width: auto;
+  max-width: 250px;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  box-sizing: border-box;
+  justify-content: center;
+  padding: 20px;
+  gap: 5px;
+}
+
+.pokeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.pokeInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.typesDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  box-sizing: border-box;
+  gap: 5px;
+  margin: 5px;
+}
+
+.normal {
+  background-color: #b3a9a2;
+}
+
+.fire {
+  background-color: #ee9f38;
+}
+
+.water {
+  background-color: #2d8be9;
+}
+
+.grass {
+  background-color: #5bdb42;
+}
+
+.electric {
+  background-color: #e2df08;
+  color: #25262b !important;
+}
+
+.ice {
+  background-color: #84e2ff;
+  color: #25262b !important;
+}
+
+.fighting {
+  background-color: #5f0a0a;
+}
+
+.poison {
+  background-color: #5c106e;
+}
+
+.ground {
+  background-color: #ceb888;
+  color: #25262b !important;
+}
+
+.flying {
+  background-color: #898db8;
+}
+
+.psychic {
+  background-color: #db3fb4;
+}
+
+.bug {
+  background-color: #acff3f;
+  color: #25262b !important;
+}
+
+.rock {
+  background-color: #8b5401;
+}
+
+.ghost {
+  background-color: #37145e;
+}
+
+.dragon {
+  background-color: #7a00dd;
+}
+
+.dark {
+  background-color: #20252c;
+}
+
+.steel {
+  background-color: #c0cad4;
+  color: #25262b !important;
+}
+
+.fairy {
+  background-color: #eea9dd;
+  color: #25262b !important;
+}
+
+body {
+  background-color: #f0f0f0;
+  margin: 0;
+  font-family: "Lexend Deca", sans-serif;
+}
+
+.header {
+  background-color: #1c0488;
+}
+.header__link {
+  text-decoration: none;
+}
+.header__title {
+  color: #eeecec;
+  font-weight: 900;
+  margin: 0;
+}
+.header__title:hover {
+  color: #c2c2c2;
+}
+.header__title:active {
+  color: #a5a4a4;
+  transform: scale(0.95);
+}
+
+#pokeSearch {
+  border: 5px solid #b2cdf5;
+  height: 48px;
+  width: 40%;
+  font-size: 1.2rem;
+  font-family: "Lexend Deca", sans-serif;
+  padding-left: 10px;
+}
+
+#search-button {
+  background-color: #972f21;
+  color: #eeecec;
+  padding: 13px 20px;
+  border: none;
+  font-weight: 400;
+  font-size: 1.2rem;
+  font-family: "Lexend Deca", sans-serif;
+}
+#search-button:hover {
+  cursor: pointer;
+  background-color: #0e3652;
+}
+#search-button:active {
+  transform: scale(0.95);
+  background-color: #204f70;
+}
+
+.pokeCard {
+  background-color: #fcf8f8;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+.pokeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.pokeName {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.pokeType {
+  border-radius: 20px;
+  padding: 5px 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  text-align: center;
+  letter-spacing: 0.1rem;
+  color: #eeecec;
+}/*# sourceMappingURL=styles.css.map */
